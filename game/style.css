@@ -1,0 +1,25 @@
+/* The Flooded Glasshouse: page frame around the single-room canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04100f;
+  height: 100%;
+  overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(120% 90% at 50% 0%, #0a2422 0%, #04100f 70%);
+}
+#room {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75);
+}
